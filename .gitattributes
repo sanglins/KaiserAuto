@@ -1,0 +1,4 @@
+# 校验文件固定 LF，避免 Windows 检出带 CR 导致 sha256sum -c 失败
+*.sha256 text eol=lf
+*.tar.gz binary
+*.md     text eol=lf
